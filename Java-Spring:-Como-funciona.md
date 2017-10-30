@@ -68,3 +68,4 @@ public class BookController {
     }
 ```
 Esto retorna una url que será la encargada de consultar el front-end, a traves de la /book esta podrá a través de un POST de la búsqueda, retornar lo necesario.
+![](https://malalanayake.files.wordpress.com/2014/07/spring-mvc1.png)

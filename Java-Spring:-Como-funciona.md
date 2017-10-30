@@ -67,3 +67,4 @@ public class BookController {
         return books;
     }
 ```
+Esto retorna una url que será la encargada de consultar el front-end, a traves de la /book esta podrá a través de un POST de la búsqueda, retornar lo necesario.
